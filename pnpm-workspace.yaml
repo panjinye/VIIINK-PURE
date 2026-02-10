@@ -1,0 +1,7 @@
+# pnpm-workspace.yaml
+packages:
+  # 匹配项目根目录（单包项目）
+  - "."
+  # 如果是多包项目，添加子包路径，例如：
+  # - "packages/*"
+  # - "apps/*"

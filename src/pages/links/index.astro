@@ -1,0 +1,70 @@
+---
+import links from 'public/links.json'
+import config from 'virtual:config'
+
+import { Collapse, Timeline } from 'astro-pure/user'
+import PageLayout from '@/layouts/CommonPage.astro'
+import FriendCircle from '@/components/links/FriendCircle.astro'
+import FriendList from '@/components/links/FriendList.astro'
+
+const headings = [
+  { depth: 2, slug: 'common-links', text: '普通链接' },
+  { depth: 2, slug: 'special-links', text: '特别链接' },
+  { depth: 2, slug: 'small-circle', text: '朋友圈子' },
+  { depth: 2, slug: 'apply-links', text: '申请链接' }
+]
+
+const { friends } = links
+const linksConf = config.integ.links
+
+---
+
+<PageLayout title='链接' {headings} comment>
+  <p>友链随机排序</p>
+  <h2 id='common-links'>普通链接</h2>
+  <FriendList list={friends[0]} />
+  <p>
+    使用 <a href='https://github.com/cworld1/astro-theme-pure' target='_blank'
+      >Astro Theme Pure</a
+    > 的链接：
+  </p>
+  <FriendList list={friends[1]} />
+  <Collapse title='状态异常的链接'>
+    <FriendList list={friends[2]} />
+  </Collapse>
+  <Collapse title='链接历史记录'>
+    <Timeline events={linksConf.logbook} />
+  </Collapse>
+  <h2 id='special-links'>特别链接</h2>
+  <FriendList list={friends[3]} />
+
+  <h2 id='small-circle'>朋友圈子</h2>
+  <FriendCircle />
+
+  <h2 id='apply-links'>申请链接</h2>
+  <p>本站信息（点击复制）：</p>
+  <blockquote class='not-prose grid grid-cols-[auto_1fr] gap-x-2 break-words border-s-4 ps-4'>
+    {
+      linksConf.applyTip.map(({ name, val }) => {
+        const script = `navigator.clipboard.writeText('${val}');document.dispatchEvent(new CustomEvent('toast',{detail:{message:'已复制 "${val}" 到剪贴板！'}}))`
+        return (
+          <>
+            <span class='text-end'>{name}:</span>
+            <samp class='cursor-pointer' onclick={script}>
+              {val}
+            </samp>
+          </>
+        )
+      })
+    }
+  </blockquote>
+
+  <p>
+    可通过下方留言申请友链。</p>
+    <p>申请说明：</p>
+  <ul>
+    <li>原创内容、独立域名、稳定更新</li>
+    <li>真诚互动、留言往来、彼此见证持续创作</li>
+    <li>内容不违反国家法律</li>
+  </ul>
+</PageLayout>

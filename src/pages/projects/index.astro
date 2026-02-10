@@ -1,0 +1,461 @@
+---
+import { Image } from 'astro:assets'
+
+import { Button, Collapse, Icon } from 'astro-pure/user'
+import PageLayout from '@/layouts/CommonPage.astro'
+import ProjectSection from '@/components/projects/ProjectSection.astro'
+import Sponsorship from '@/components/projects/Sponsorship.astro'
+import alipay from '@/assets/alipay-qrcode.webp'
+import wechat from '@/assets/wechat-qrcode.webp'
+
+const headings = [
+  { depth: 2, slug: 'applications', text: '应用程序' },
+  { depth: 2, slug: 'programs', text: '项目程序' },
+  { depth: 2, slug: 'learnings', text: '学习笔记' },
+  { depth: 2, slug: 'others', text: '其他项目' },
+  { depth: 2, slug: 'gpg-signature', text: 'GPG签名' },
+  { depth: 2, slug: 'sponsorship', text: '赞助支持' }
+]
+---
+
+<PageLayout title='项目' {headings} view>
+  <p>GitHub 活动：</p>
+  <p>
+    <Image
+      src='https://ghchart.rshah.org/659eb9/cworld1'
+      alt='github activities'
+      inferSize
+      loading='lazy'
+    />
+  </p>
+  <p>
+    如果你认为在项目上合作会很有用或有趣，你可以捐赠支持我的工作或联系我讨论项目。
+  </p>
+  <Button title='查看赞助' class='w-fit' href='#sponsorship'>
+    <Icon class='size-5' name='receive-money' slot='before' />
+  </Button>
+
+  <h2 id='applications'>应用程序</h2>
+  <ProjectSection
+    projects={[
+      {
+        name: '🔄 Ext Case Converter [Desktop]',
+        description:
+          '一个简单的工具，用于在大写和小写之间转换文件扩展名',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/ext-case-converter' },
+          { type: 'release', href: 'https://github.com/cworld1/ext-case-converter/releases' }
+        ]
+      },
+      {
+        name: '📋 Nas Dashboard [Web]',
+        description: '一个美观且简约的NAS仪表盘。尽可能静态化 ',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/nas-dashboard' },
+          { type: 'site', href: 'https://cworld1.github.io/nas-dashboard' }
+        ]
+      },
+      {
+        name: '💡 DDC Control [CLI]',
+        description:
+          '一个纯Rust应用程序，使用DDC/CI协议调整显示器亮度',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/ddc-control' },
+          { type: 'release', href: 'https://github.com/cworld1/ddc-control/releases' }
+        ]
+      },
+      {
+        name: '🎵 flac2mp3 [CLI]',
+        description:
+          '一个纯Rust驱动的应用程序，将flac音频文件转换为mp3格式',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/flac2mp3' },
+          { type: 'release', href: 'https://github.com/cworld1/flac2mp3/releases' }
+        ]
+      },
+      {
+        name: '➕ Pure New Tab [Browser Ext]',
+        description: '一个开源、干净且简约的新标签页扩展',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/pure-new-tab' },
+          { type: 'site', href: 'https://cworld0.com/blog/pure-new-tab' }
+        ]
+      },
+      {
+        name: '📒 Notie [Android]',
+        description:
+          '符合Material You规范的Android笔记应用，使用Java开发',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/notie' },
+          { type: 'release', href: 'https://github.com/cworld1/notie/releases' }
+        ]
+      }
+    ]}
+  />
+  <Collapse title='已归档项目'>
+    <ProjectSection
+      projects={[
+        {
+          name: 'Novel Analysis [Web]',
+          description: 'A simple project for analyzing Chinese novels',
+          links: [
+            { type: 'github', href: 'https://github.com/cworld1/novel-analysis' },
+            { type: 'site', href: 'https://cworld1.github.io/novel-analysis' }
+          ]
+        },
+        {
+          name: '💌 Fluent Mail [Desktop]',
+          description:
+            'A program to send and receive emails with attachments supported by C++, Qt and SQL',
+          links: [
+            { type: 'github', href: 'https://github.com/cworld1/fluent-mail' },
+            { type: 'release', href: 'https://github.com/cworld1/fluent-mail/releases' }
+          ]
+        },
+        {
+          name: 'Kinect Camera Neural [Desktop]',
+          description:
+            'An AI program that using Kinect camera and shows neural networks and human skeleton',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/tcm' }]
+        },
+        {
+          name: 'PureWeather [Android]',
+          description:
+            'Weather at a glance! Current and forecast weather for anywhere in the world',
+          links: [
+            { type: 'github', href: 'https://github.com/cworld1/PureWeather' },
+            { type: 'release', href: 'https://github.com/cworld1/PureWeather/releases' }
+          ]
+        },
+        {
+          name: 'Student Score System [Desktop]',
+          description:
+            'A student performance management system built using Qt and developed using C++',
+          links: [
+            { type: 'github', href: 'https://github.com/cworld1/stu-score-sys' },
+            { type: 'release', href: 'https://github.com/cworld1/stu-score-sys/releases' }
+          ]
+        },
+        {
+          name: 'Momotap [Web]',
+          description: 'A mainland China friendly version extracted from Momotap',
+          links: [
+            { type: 'github', href: 'https://github.com/cworld1/momotap' },
+            { type: 'site', href: 'https://cworld1.github.io/momotap' }
+          ]
+        },
+        {
+          name: 'Aircraft Booking System',
+          description: 'Aircraft booking system for terminal ui using C lan',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/aircraft-booking-system' }]
+        }
+      ]}
+    />
+  </Collapse>
+
+  <h2 id='programs'>项目程序</h2>
+  <ProjectSection
+    projects={[
+      {
+        name: '🎨 Astro Theme Pure',
+        description: '一个由Astro构建的简单、快速且强大的博客和文档主题',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/astro-theme-pure' },
+          { type: 'site', href: 'https://astro-pure.js.org/' },
+          { type: 'doc', href: 'https://astro-pure.js.org/docs/list' },
+          { type: 'release', href: 'https://www.npmjs.com/package/astro-pure' }
+        ]
+      },
+      {
+        name: '🤖 Health Assistant AI',
+        description:
+          '一个专业的AI驱动健康咨询平台，为用户提供个性化的健康建议',
+        links: [{ type: 'github', href: 'https://github.com/cworld1/health-assistant-ai' }]
+      },
+      {
+        name: '📺 Five Star Sports Stream',
+        description: '随心观看五星体育直播',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/five-star-stream' },
+          { type: 'release', href: 'https://github.com/cworld1/five-star-stream/releases' }
+        ]
+      },
+      {
+        name: '🎨 Pure CSDN',
+        description:
+          '一个用于CSDN净化和阅读体验优化的usercss脚本',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/pure-csdn' },
+          { type: 'site', href: 'https://github.com/cworld1/pure-csdn/raw/main/pure-csdn.user.css' }
+        ]
+      },
+      {
+        name: '🧑 Ark Avatar',
+        description: '在线生成明日方舟风格头像',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/ark-avatar' },
+          { type: 'site', href: 'https://ark-avatar.netlify.app/' }
+        ]
+      },
+      {
+        name: '🧩 rehype-autolink-headings-simple',
+        description: 'rehype-autolink-headings的简化版本',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/rehype-autolink-headings-simple' },
+          { type: 'release', href: 'https://www.npmjs.com/package/rehype-autolink-headings-simple' }
+        ]
+      }
+    ]}
+  />
+  <Collapse title='已归档项目'>
+    <ProjectSection
+      projects={[
+        {
+          name: 'pingpong-calculation',
+          description: 'A calculation of pingpong play sport using go and rust',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/pingpong-calculation' }]
+        },
+        {
+          name: 'pingpong-simulation',
+          description: 'A simulation and calculation of pingpong play sport using unity 3d',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/pingpong-simulation' }]
+        },
+        {
+          name: 'Arknights Telegram Bot',
+          description: 'Telegram Bot for Arknights',
+          links: [
+            { type: 'github', href: 'https://github.com/IJNKAWAKAZE/arknights_bot' },
+            { type: 'site', href: 'https://t.me/PtiIopsis_bot' },
+            {
+              type: 'doc',
+              href: 'https://github.com/IJNKAWAKAZE/arknights_bot/blob/main/docs/Development.md'
+            }
+          ]
+        },
+        {
+          name: 'PaiGram',
+          description: 'Telegram robot, query the official Genshin information',
+          links: [
+            { type: 'github', href: 'https://github.com/PaiGramTeam/PaiGram' },
+            { type: 'site', href: 'https://t.me/PaimonMasterBot' },
+            { type: 'doc', href: 'https://docs.paimon.vip/' }
+          ]
+        },
+        {
+          name: 'Novel Data',
+          description: 'The data repository of novel analysis',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/novel-data' }]
+        },
+        {
+          name: 'N Queens Problem',
+          description: 'A solution of solving N Queens Problem',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/nqueens-problem' }]
+        },
+        {
+          name: 'Gaussian NB',
+          description:
+            'Simulating the Parsimonious Bayesian Algorithm with Python and Finding the Probability Prediction of Breast Cancer ',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/gaussian-nb' }]
+        },
+        {
+          name: 'Business Data Analysis',
+          description:
+            'Using python and jupyter notebook to analyze the data of electrical appliances, and then using the data to predict the sales of electrical appliances',
+          links: [
+            { type: 'github', href: 'https://github.com/cworld1/business-data' },
+            { type: 'site', href: 'https://github.com/cworld1/business-data/blob/main/main.ipynb' }
+          ]
+        },
+        {
+          name: 'Search Switcher',
+          description: 'Add links to each other in search engines',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/search-switcher' }]
+        },
+        {
+          name: 'Poker Hover Effect [Web]',
+          description: 'A demo HTML program that shows poker hover effect only using CSS',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/poker-hover-effect' }]
+        },
+        {
+          name: 'Effect of Browser Multi-Window Stacking [Web]',
+          description: 'A demo program that shows effect of browser multi-window stacking',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/browser-multiwin-stack' }]
+        },
+        {
+          name: 'Vue Login [Web]',
+          description: 'A simple Vue designed login program',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/vue-login' }]
+        },
+        {
+          name: 'Pure Baidu',
+          description: 'Baidu search page beautification module',
+          links: [
+            { type: 'doc', href: 'https://cworld0.com/blog/pure-baidu' },
+            { type: 'site', href: 'https://userstyles.org/styles/173673/pure' }
+          ]
+        }
+      ]}
+    />
+  </Collapse>
+
+  <h2 id='learnings'>学习笔记</h2>
+  <ProjectSection
+    class='my-2'
+    projects={[
+      {
+        name: '操作系统原理学习',
+        description: 'CWorld学习操作系统原理的一些笔记和代码',
+        image: 'osp-learning.png',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/osp-learning' },
+          { type: 'site', href: 'https://cworld1.github.io/osp-learning' },
+          { type: 'doc', href: 'https://cworld1.github.io/osp-learning/README' }
+        ]
+      },
+      {
+        name: '计算机组成原理学习',
+        description: 'CWorld学习计算机组成原理的一些笔记和代码',
+        image: 'ccp-learning.png',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/ccp-learning' },
+          { type: 'site', href: 'https://cworld1.github.io/ccp-learning' },
+          { type: 'doc', href: 'https://cworld1.github.io/ccp-learning/README' }
+        ]
+      },
+      {
+        name: '数据库学习',
+        description: '学习数据库的一些笔记和代码',
+        image: 'db-learning.png',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/db-learning' },
+          { type: 'site', href: 'https://cworld1.github.io/db-learning' }
+        ]
+      },
+      {
+        name: '计算机网络学习',
+        description: '学习计算机网络的一些笔记和代码',
+        image: 'cn-learning.png',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/cn-learning' },
+          { type: 'site', href: 'https://cworld1.github.io/cn-learning' }
+        ]
+      },
+      {
+        name: '数据分析学习',
+        description: '学习数据分析的一些笔记和代码',
+        image: 'da-learning.png',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/da-learning' },
+          { type: 'site', href: 'https://cworld1.github.io/da-learning' }
+        ]
+      },
+      {
+        name: 'Linux学习',
+        description: '学习Linux的一些笔记和代码',
+        image: 'linux-learning.png',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/linux-learning' },
+          { type: 'site', href: 'https://cworld1.github.io/linux-learning' }
+        ]
+      },
+      {
+        name: 'R语言学习',
+        description: '学习R语言的一些笔记和代码',
+        image: 'r-learning.png',
+        links: [
+          { type: 'github', href: 'https://github.com/cworld1/r-learning' },
+          { type: 'site', href: 'https://cworld1.github.io/r-learning' }
+        ]
+      }
+    ]}
+  />
+
+  <Collapse title='已归档项目'>
+    <ProjectSection
+      projects={[
+        {
+          name: 'Rust学习',
+          description: 'CWorld学习Rust的一些笔记和代码',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/rust-learning' }]
+        },
+        {
+          name: 'Unity学习',
+          description: '学习Unity的一些笔记和代码',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/unity-learning' }]
+        },
+        {
+          name: 'Matlab学习',
+          description: '学习Matlab的一些笔记和代码',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/matlab-learning' }]
+        },
+        {
+          name: 'Java学习',
+          description: '学习Java的一些笔记和代码',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/java-learning' }]
+        },
+        {
+          name: 'C语言学习',
+          description: '学习C语言的一些笔记和代码',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/c-learning' }]
+        },
+        {
+          name: 'Vue学习',
+          description: '学习Vue的一些笔记和代码',
+          links: [{ type: 'github', href: 'https://github.com/cworld1/vue-learning' }]
+        }
+      ]}
+    />
+  </Collapse>
+
+  <h2 id='others'>其他项目</h2>
+  <ProjectSection
+    projects={[
+      {
+        name: 'Dotfiles',
+        description: '个人*unix配置文件',
+        links: [{ type: 'github', href: 'https://github.com/cworld1/dotfiles' }]
+      },
+      {
+        name: 'Neovim配置',
+        description: '个人Neovim配置文件',
+        links: [{ type: 'github', href: 'https://github.com/cworld1/nvim-config' }]
+      },
+      {
+        name: 'CWorld网站',
+        description: 'CWorld的个人网站',
+        links: [{ type: 'github', href: 'https://github.com/cworld1/cworld1' }]
+      }
+    ]}
+  />
+
+  <h2 id='sponsorship'>赞助支持</h2>
+  <p>国内方式：<a href="https://afdian.com/a/ficor" target="_blank">爱发电</a>、微信或支付宝 </p>
+  <Sponsorship
+    methods={[
+      { name: '微信', icon: 'wechat-pay', image: wechat },
+      { name: '支付宝', icon: 'alipay', image: alipay }
+    ]}
+  />
+  <p>赞助后请留言或主动联系我。我的邮箱是:ficor@qq.com</p>
+  <p>感谢以下赞助者：</p>
+</PageLayout>
+
+<style>
+  .sponsorship-card {
+    & .sponsorship-card-img {
+      opacity: 0.3;
+      --un-blur: blur(4px);
+      filter: var(--un-blur);
+    }
+
+    &:hover {
+      & .sponsorship-card-icon {
+        opacity: 0;
+      }
+      & .sponsorship-card-img {
+        opacity: 1;
+        --un-blur: blur(0);
+      }
+    }
+  }
+</style>

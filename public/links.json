@@ -1,0 +1,437 @@
+{
+  "friends": [
+    {
+      "id_name": "cf-links",
+      "desc": "Common links included in circle friends",
+      "link_list": [
+        {
+		"name": "荒野菲克",
+		"link": "https://ficor.net",
+		"feed": "https://ficor.net/feed",
+		"avatar": "https://img.ficor.net/uploads/2026/01/6960704808a61.webp",
+		"intro": "在路上的思绪与脚印"
+	},
+	{
+		"name": "静·夜·思",
+		"link": "https://blog.ficor.net",
+		"feed": "https://blog.ficor.net/feed",
+		"avatar": "https://img.ficor.net/uploads/2025/11/6914480601006.webp",
+		"intro": "网页中的诗意与宁静"
+	},
+	{
+		"name": "ACEVS",
+		"link": "https://acevs.com",
+		"feed": "https://acevs.com/feed",
+		"avatar": "https://cravatar.cn/avatar/ffc1ac2ecde17b2eb1caff3e94c119fdaea4dc1a947a08a3092b388bf9b454d0?s=32&d=identicon&r=g",
+		"intro": "你坚持过什么事情？"
+	},
+	{
+		"name": "我是军爸",
+		"link": "https://me.xu19.com",	
+		"feed": "https://me.xu19.com/feed",
+		"avatar": "https://cravatar.cn/avatar/6e688e8773b5bd7dd15d86d97bbb3561",
+		"intro": "记录单片机编程教学、生活与成长点滴"
+	},
+	{
+		"name": "瓦匠不舟",
+		"link": "https://airy.ink",
+		"feed": "https://airy.ink/feed",
+		"avatar": "https://cravatar.cn/avatar/060afceaea08afc40f8bcef99fe8542a",
+		"intro": "大家都是倔强的人"
+	},
+	{
+		"name": "Yang's Blog",
+		"link": "https://knay.net",
+		"feed": "https://knay.net/feed",
+		"avatar": "https://knay.net/avatar/yang.webp",
+		"intro": "一亩三分地，记录生活，分享见闻"
+	},
+	{
+		"name": "旺东自留地",
+		"link": "https://wang618.cn",
+		"feed": "https://wang618.cn/rss.php",
+		"avatar": "https://wang618.cn/logo.gif",
+		"intro": "网页中的诗意与宁静"
+	},
+	{
+		"name": "朱小呆",
+		"link": "https://zhujay.com",
+		"feed": "https://zhujay.com/feed",
+		"avatar": "https://zhujay.com/avatars/webhead/wh2.png",
+		"intro": "记录生活分享美好"
+	},
+	{
+		"name": "西风",
+		"link": "https://xifeng.net",
+		"feed": "https://xifeng.net/feed",
+		"avatar": "https://xifeng.net/avatars/avatar.svg",
+		"intro": "源于热爱而去创造"
+	},
+	{
+		"name": "且听书吟",
+		"link": "https://yufan.me",
+		"feed": "https://yufan.me/feed",
+		"avatar": "https://yufan.me/logo.svg",
+		"intro": "诗与梦想的远方"
+	},
+	{
+		"name": "旅行漫记",
+		"link": "https://synyan.cn",
+		"feed": "https://synyan.cn/feed",
+		"avatar": "https://synyan.cn/wp-content/themes/hera-develop/build/avatars/logo.png",
+		"intro": "博物馆爱好者"
+	},
+	{
+		"name": "竹炉山房",
+		"link": "https://synyan.cn/t",
+		"feed": "https://synyan.cn/t/feed,",
+		"avatar": "https://synyan.cn/wp-content/themes/hera-develop/build/avatars/logo.png",
+		"intro": "旅游点打卡员"
+	},
+	{
+		"name": "1900'Blog",
+		"link": "https://1900.live",	
+		"feed": "https://1900.live/feed",
+		"avatar": "https://1900.live/logo.svg",
+		"intro": "孤独的互联网冲浪大师"
+	},
+	{
+		"name": "老张博客",
+		"link": "https://laozhang.org",	
+		"feed": "https://laozhang.org/feed",
+		"avatar": "http://pic.laozhang.org/i/2023/04/07/642f72584c9a1.png",
+		"intro": "生活琐记，技术折腾，乐在记录点滴与分享"
+	},
+	{
+		"name": "老刘博客",
+		"link": "https://iliu.org",	
+		"feed": "https://iliu.org/index.xml",
+		"avatar": "https://iliu.org/img/avatar_hu_d283e3d89b102ad6.png",
+		"intro": "热爱传统文化，验光师"
+	},
+	{
+		"name": "似水流年",
+		"link": "https://my1981.cn",	
+		"feed": "https://my1981.cn/feed",
+		"avatar": "https://weavatar.com/avatar/65cd1f408c1cc0949b34d3cd2acad0cb5a2b8c362ebf31ca9ee0dc9edcc63e81?s=100&r=g",
+		"intro": "如花美眷，怎敌得过似水流年"
+	},
+	{
+		"name": "陈锐—响石潭",
+		"link": "https://www.chenrui.com",	
+		"feed": "https://www.chenrui.com/feed.php",
+		"avatar": "https://www.chenrui.com/zb_users/upload/2026/01/20260103005431176737287110422.png",
+		"intro": "记录活着"
+	},
+	{
+		"name": "皇家元林",
+		"link": "https://hjyl.org",	
+		"feed": "https://hjyl.org/feed",
+		"avatar": "https://img.hjyl.org/uploads/2019/10/about-me.png",
+		"intro": "网页中的诗意与宁静"
+	},
+	{
+		"name": "子夜松声",
+		"link": "https://xyzbz.cn",	
+		"feed": "https://xyzbz.cn/feed",
+		"avatar": "https://cn.cravatar.com/avatar/120340d1df519f4e28613fe5d404b286?s=96&d=mp&r=g",
+		"intro": "互联网爱好者"
+	},
+	{
+		"name": "Counting Stars💫",
+		"link": "https://hux.ink",	
+		"feed": "https://hux.ink/index.xml",
+		"avatar": "https://weavatar.com/avatar/d44fe4344f5b822fe55c92d04b874cbad2e22babd866c84a62d71afb0e86e9b5?d=letter&letter=%E8%90%BD",
+		"intro": "欲买桂花同载酒，终不似，少年游"
+	},
+	{
+		"name": "老T博客",
+		"link": "https://lawtee.com",	
+		"feed": "https://lawtee.com/index.xml",
+		"avatar": "https://lawtee.com/avatars/favicon.png",
+		"intro": "聚焦法律、科技和生活"
+	},
+	{
+		"name": "蒙需",
+		"link": "https://jiangcl.com",	
+		"feed": "https://jiangcl.com/feed",
+		"avatar": "https://img.ficor.net/uploads/2025/11/6914480601006.webp",
+		"intro": "律师"
+	},
+	{
+		"name": "破袜子",
+		"link": "https://pewae.com",	
+		"feed": "https://pewae.com/feed",
+		"avatar": "https://pewae.com/wp-content/uploads/cropped-logo-20251231-1-270x270.png",
+		"intro": "一个脱离不了低级趣味的人"
+	},
+	{
+		"name": "Keyle's Blog",
+		"link": "https://vrast.cn",	
+		"feed": "https://vrast.cn/atom.xml",
+		"avatar": "https://vrast.cn/favicon.ico",
+		"intro": "记录一些偶尔冒出来转眼就会忘的灵感"
+	},
+	{
+		"name": "孤鬥",
+		"link": "https://d-d.design",	
+		"feed": "https://d-d.design/feed",
+		"avatar": "https://img.ficor.net/uploads/2025/11/6914480601006.webp",
+		"intro": "做自己，不隨波逐流，不妥協"
+	},
+	{
+		"name": "木竹",
+		"link": "https://www.laomuzhu.cn",	
+		"feed": "https://www.laomuzhu.cn/feed",
+		"avatar": "https://www.laomuzhu.cn/img/touxiang.jpg",
+		"intro": "在字里行间慢慢生长"
+	},
+	{
+		"name": "三十海河",
+		"link": "https://ihaihe.cn",	
+		"feed": "https://ihaihe.cn/feed",
+		"avatar": "https://ihaihe.cn/wp-content/uploads/2025/03/touxiang.png",
+		"intro": "扩大自己的自由边界"
+	},
+	{
+		"name": "彬红茶日记",
+		"link": "https://note.redcha.cn",	
+		"feed": "https://note.redcha.cn/feed",
+		"avatar": "https://note.redcha.cn/upload/favicon-256x256.png",
+		"intro": "生活原本沉闷，但跑起来就有风"
+	},
+	{
+		"name": "obaby@mars",
+		"link": "https://oba.by",	
+		"feed": "https://oba.by/feed",
+		"avatar": "https://gg.lang.bi/avatar/d6ebc088df916bcc9e8b94a09f9b0f604e57be54b04bd520c6db2492740fc563?s=90&d=identicon&r=r",
+		"intro": "黑客程序媛"
+	},
+	{
+		"name": "皮皮社",
+		"link": "https://www.pipishe.com",	
+		"feed": "https://www.pipishe.com/feed",
+		"avatar": "https://www.pipishe.com/tx.webp",
+		"intro": "皮一下~很开心"
+	},
+	{
+		"name": "Jack's Space",
+		"link": "https://veryjack.com",	
+		"feed": "https://veryjack.com/feed",
+		"avatar": "https://veryjack.com/wp-content/uploads/2025/05/avatar_transparant.webp",
+		"intro": "Everything happens for the best"
+	},
+	{
+		"name": "雅余",
+		"link": "https://yayu.net",	
+		"feed": "https://yayu.net/feed",
+		"avatar": "https://yayu.net/wp-content/themes/yayu/assets/avatars/icon.png",
+		"intro": "茶余饭后，闲情雅致"
+	},
+	{
+		"name": "灰常记忆",
+		"link": "https://bestcherish.com",	
+		"feed": "https://bestcherish.com/feed",
+		"avatar": "https://bestcherish.com/avatar/favicon.svg",
+		"intro": "记录生活 珍藏回忆"
+	},
+	{
+		"name": "韩情脉脉",
+		"link": "https://www.hxy.cc",	
+		"feed": "https://www.hxy.cc/feed",
+		"avatar": "https://www.hxy.cc/ico.png",
+		"intro": "任何记录都是为了让以后有迹可循"
+	},
+	{
+		"name": "全局变量",
+		"link": "https://ilogs.cn",	
+		"feed": "https://ilogs.cn/feed",
+		"avatar": "https://img.ficor.net/uploads/2025/11/6914480601006.webp",
+		"intro": "记录生活中的平凡事"
+	},
+	{
+		"name": "黑桃三",
+		"link": "https://heitaosan.com",	
+		"feed": "https://heitaosan.com/feed",
+		"avatar": "https://cn.cravatar.com/avatar/afcb21221b3785f83e89cb3c63ed4020",
+		"intro": "有梦想的人，永远年轻"
+	},
+	{
+		"name": "缓坡日记",
+		"link": "https://amrx.me",
+		"feed": "https://amrx.me/feed",
+		"avatar": "https://thirdqq.qlogo.cn/g?b=qq&nk=160860446&s=100",
+		"intro": "网页中的诗意与宁静"
+	},
+	{
+		"name": "笔记星球",
+		"link": "https://note-star.cn",
+		"feed": "https://note-star.cn/feed",
+		"avatar": "https://note-star.cn/shortcut/logo.ico",
+		"intro": "网页中的诗意与宁静"
+	},
+	{
+		"name": "燕渡寒潭",
+		"link": "https://hisherry.com",	
+		"feed": "https://hisherry.com/feed",
+		"avatar": "https://cravatar.cn/avatar/c822f896a44080703a0845eb6a1ead02d72859e9e0273df32806698db9516512?s=42&r=g",
+		"intro": "别为活命而败坏生存之根"
+	},
+	{
+		"name": "我心向阳",
+		"link": "https://www.hollowman.cn",	
+		"feed": "https://www.hollowman.cn/feed",
+		"avatar": "https://www.hollowman.cn/favicon.png",
+		"intro": "看清生活的真相后依然热爱生活"
+	},
+	{
+		"name": "GitHub",
+		"link": "https://github.com",
+		"avatar": "https://github.githubassets.com/favicons/favicon.svg",
+		"intro": "The future of building happens together."
+	},
+	{
+		"name": "莫比乌斯",
+		"link": "https://onojyun.com",	
+		"feed": "https://onojyun.com/feed",
+		"avatar": "https://onojyun.com/wp-content/uploads/2024/03/a2d42-cropped-mobius_icon_black-edited.png",
+		"intro": "写作，是一场自我悖驳的旅程"
+	},
+	{
+		"name": "梦幻辰风",
+		"link": "https://www.mhcf.net",	
+		"feed": "https://www.mhcf.net/feed",
+		"avatar": "https://www.mhcf.net/mhcf.ico",
+		"intro": "壹个永恒的部落格"
+	},
+	{
+		"name": "品味苏州",
+		"link": "https://pwsz.com",	
+		"feed": "https://pwsz.com/feed",
+		"avatar": "https://pwsz.com/myimg/pwsz_logo.png",
+		"intro": "生活在人间天堂"
+	},
+	{
+		"name": "徐建伟",
+		"link": "http://www.xulog.cn",	
+		"feed": "http://www.xulog.cn/index.php?act=feed",
+		"avatar": "https://bu.dusays.com/2023/01/29/63d5bf7fa0d2c.png",
+		"intro": "记录生活 珍藏回忆"
+	},
+	{
+		"name": "崔话记",
+		"link": "https://cuixiping.com",	
+		"feed": "https://cuixiping.com/blog/feed/atom/",
+		"avatar": "https://cuixiping.com/logo-cat.svg",
+		"intro": "向着理想的方向，爬一会儿，躺一会儿"
+	},
+	{
+		"name": "周天记",
+		"link": "https://zhoutian.com",	
+		"feed": "https://zhoutian.com/rss.xml",
+		"avatar": "https://bu.dusays.com/2023/01/29/63d5bf7fa0d2c.png",
+		"intro": "记录生活里的小美好"
+	}
+]
+    },
+    {
+      "id_name": "astro-theme-pure",
+      "desc": "Astro theme pure links",
+      "link_list": [
+        {
+          "name": "Arthals' ink",
+          "intro": "所见高山远木，阔云流风；所幸岁月盈余，了无拘束",
+          "link": "https://arthals.ink/",
+          "avatar": "https://cdn.arthals.ink/Arthals.png",
+          "feed": "https://arthals.ink/rss.xml",
+          "email": "zhuozhiyongde@126.com"
+        },
+        {
+          "name": "Yutong's Site",
+          "intro": "My compass is curiosity.",
+          "link": "https://www.lyt0112.com/",
+          "avatar": "https://cdn.lyt0112.com/avatars/square_d&t.jpeg",
+          "email": "lyt0112@outlook.com",
+          "feed": "https://www.lyt0112.com/rss.xml"
+        },
+        {
+          "name": "Shuoer’s blog",
+          "intro": "透过窗户看星星",
+          "link": "https://www.averyc.top/",
+          "avatar": "https://www.averyc.top/avatars/avatar.jpg",
+          "feed": "https://www.averyc.top/rss.xml"
+        },
+        {
+          "name": "Avery’s Blog",
+          "intro": "Everyday is a new beginning",
+          "link": "https://shuoer.top/",
+          "avatar": "https://shuoer.top/favicon/favicon.ico",
+          "feed": "https://shuoer.top/rss.xml"
+        },
+        {
+          "name": "梨尽兴",
+          "intro": "A place for peace",
+          "link": "https://blog.ljx.icu/",
+          "avatar": "https://blog.ljx.icu/favicon.png",
+          "feed": "https://blog.ljx.icu/rss.xml"
+        },
+        {
+          "name": "星河避难所",
+          "intro": "写代码，也写自己",
+          "link": "https://hejunjie.life/",
+          "avatar": "https://hejunjie.life/avatar.jpg",
+          "feed": "https://hejunjie.life/rss.xml"
+        },
+        {
+          "name": "The Sejolyn Memo",
+          "intro": "让其如是所示，而非如我所愿。",
+          "link": "https://sejolyn.fyi/",
+          "avatar": "https://sejolyn.fyi/avatar.jpg",
+          "feed": "https://sejolyn.fyi/rss.xml"
+        }
+      ]
+    },
+    {
+      "id_name": "inactive-links",
+      "desc": "Inactive or rule-breaking friends",
+      "link_list": [
+      ]
+    },
+    {
+      "id_name": "special-links",
+      "desc": "Other special links",
+      "link_list": [
+        {
+          "name": "十年之约",
+          "intro": "本站已签约十年之约",
+          "link": "https://foreverblog.cn/blog/2788.html",
+          "avatar": "https://avatars.githubusercontent.com/u/39395618?s=200&v=4"
+        },
+        {
+          "name": "虫洞",
+          "intro": "随机前往十年之约的成员博客",
+          "link": "https://www.foreverblog.cn/go.html",
+          "avatar": "/avatars/wormhole.png"
+        },
+        {
+          "name": "开往",
+          "intro": "随机前往开往的成员博客",
+          "link": "https://www.travellings.cn/go.html",
+          "avatar": "https://www.travellings.cn/assets/travelling.png"
+        },
+        {
+          "name": "BlogFinder",
+          "intro": "聚合优秀的个人博客，发掘优质的个人博客文章和内容",
+          "link": "https://bf.zzxworld.com/s",
+          "avatar": "https://bf.zzxworld.com/avatars/favicon.png"
+        },
+        {
+          "name": "博友圈",
+          "intro": "博客人的朋友圈",
+          "link": "https://www.boyouquan.com/blogs/cworld0.com",
+          "avatar": "https://www.boyouquan.com/assets/avatars/sites/logo/logo-small.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+---
+import { Button, Collapse, Spoiler, Timeline } from 'astro-pure/user'
+import PageLayout from '@/layouts/CommonPage.astro'
+import Substats from '@/components/about/Substats.astro'
+import ToolSection from '@/components/about/ToolSection.astro'
+import Umami from '@/components/about/Umami.astro'
+import NotByAISvg from '@/assets/not-by-ai-badge.svg'
+
+const headings = [
+  { depth: 2, slug: 'hobbies', text: '兴趣爱好' },
+  { depth: 2, slug: 'tools', text: '使用工具' },
+  { depth: 2, slug: 'social-networks', text: '社交网络' },
+  { depth: 2, slug: 'gossips', text: '闲聊杂谈' },
+  { depth: 2, slug: 'about-blog', text: '关于博客' }
+]
+---
+
+<PageLayout title='关于' {headings} comment>
+  <p>开发者 / 设计师</p>
+  <p>
+    努力学习，寻找工作机会。计算机科学专业，经常编写代码，
+    对UI/UX设计和摄影充满热情。
+  </p>
+  <p>座右铭：Stay hungry, stay foolish. <Spoiler>求知若愚，虚怀若谷。</Spoiler></p>
+  <Button title='赞助我' class='w-fit' href='/projects#sponsorship' variant='ahead' />
+
+  {/* general-talk */}
+  <h2 id='hobbies'>兴趣爱好</h2>
+  <ul>
+    <li><b>编程</b>: 编辑器偏好 Neovim {'>'} VSCode {'>'} Zed.</li>
+    <li><b>创作</b>: Adobe系列软件，深耕UI设计领域</li>
+    <li>
+      <b>音乐</b>: 音乐偏好广泛，以电子音乐为主，喜欢尝试新歌。
+      流媒体应用偏好 Apple Music {'>'} 网易云音乐 {'>'} 其他。
+    </li>
+    <li>
+      <b>游戏</b>: 游戏偏好 Arknights {'>'} Minecraft {'>'} 独立游戏 {'>'} 音游
+      {'>'} 崩坏系列。
+    </li>
+    <li>
+      <b>业余无线电</b>: 呼号 BH8GHG，持有B类执照，更多详情请查看 <a
+        href='https://www.qrz.com/db/bh8ghg'
+        target='_blank'>QRZ</a
+      > 和
+      <a href='https://www.hamqth.com/BH8GHG' target='_blank'>HamQTH</a>。
+    </li>
+    <li>
+      <b>运动</b>: 城市夜跑和观看F1赛车。
+    </li>
+  </ul>
+
+  {/* tools */}
+  <h2 id='tools'>使用工具</h2>
+  <p>当前使用的工具如下：</p>
+  <ToolSection
+    class='mb-5'
+    title='创作工具'
+    tools={[
+      {
+        name: 'Photoshop',
+        description: '图片编辑',
+        href: 'https://www.adobe.com/products/photoshop',
+        icon: import('@/assets/tools/photoshop.svg?raw')
+      },
+      {
+        name: 'Lightroom Classic',
+        description: '照片调色',
+        href: 'https://www.adobe.com/products/photoshop-lightroom.html',
+        icon: import('@/assets/tools/lightroom.svg?raw')
+      },
+      {
+        name: 'Premiere Pro',
+        description: '视频编辑',
+        href: 'https://www.adobe.com/products/premiere',
+        icon: import('@/assets/tools/premiere.svg?raw')
+      },
+      {
+        name: 'Audition',
+        description: '音频编辑',
+        href: 'https://www.adobe.com/products/audition',
+        icon: import('@/assets/tools/audition.svg?raw')
+      }
+    ]}
+  />
+  <ToolSection
+    class='mb-5'
+    title='生产力工具'
+    tools={[
+      {
+        name: 'Microsoft Edge',
+        description: '浏览器',
+        href: 'https://www.microsoft.com/zh-cn/edge/?form=MA13FJ',
+        icon: import('@/assets/tools/firefox.svg?raw')
+      },
+      {
+        name: 'Firefox',
+        description: '浏览器',
+        href: 'https://www.mozilla.org/en-US/firefox',
+        icon: import('@/assets/tools/firefox.svg?raw')
+      },
+      {
+        name: 'Firefox',
+        description: '浏览器',
+        href: 'https://www.mozilla.org/en-US/firefox',
+        icon: import('@/assets/tools/firefox.svg?raw')
+      },
+      {
+        name: 'Tailscale',
+        description: '远程协作',
+        href: 'https://tailscale.com/',
+        icon: import('@/assets/tools/tailscale.svg?raw')
+      },
+      {
+        name: 'Obsidian',
+        description: '知识管理与笔记',
+        href: 'https://obsidian.md/',
+        icon: import('@/assets/tools/obsidian.svg?raw')
+      },
+      {
+        name: 'Zotero',
+        description: '文献管理',
+        href: 'https://www.zotero.org/',
+        icon: import('@/assets/tools/zotero.svg?raw')
+      }
+    ]}
+  />
+  <ToolSection
+    class='mb-5'
+    title='开发工具'
+    tools={[
+      {
+        name: 'VS Code',
+        description: '集成开发环境',
+        href: 'https://code.visualstudio.com/',
+        icon: import('@/assets/tools/vscode.svg?raw')
+      },
+      {
+        name: 'Neovim',
+        description: '集成开发环境',
+        href: 'https://neovim.io/',
+        icon: import('@/assets/tools/neovim.svg?raw')
+      },
+      {
+        name: 'Zed',
+        description: '文本编辑器',
+        href: 'https://zed.dev/',
+        icon: import('@/assets/tools/zed.svg?raw')
+      },
+      {
+        name: 'Unity Editor',
+        description: '游戏引擎',
+        href: 'https://unity.com/',
+        icon: import('@/assets/tools/unity.svg?raw')
+      },
+      {
+        name: 'Android Studio',
+        description: 'Android开发',
+        href: 'https://developer.android.com/studio',
+        icon: import('@/assets/tools/androidstudio.svg?raw')
+      },
+      {
+        name: 'QT Studio',
+        description: 'C++组件开发',
+        href: 'https://www.qt.io/',
+        icon: import('@/assets/tools/qt.svg?raw')
+      }
+    ]}
+  />
+  <ToolSection
+    class='mb-5'
+    title='环境工具'
+    tools={[
+      {
+        name: 'Windows 11',
+        description: '联想拯救者',
+        href: 'https://www.microsoft.com/en-us/windows/windows-11',
+        icon: import('@/assets/tools/windows11.svg?raw')
+      },
+      {
+        name: 'Debian GNU/Linux 12',
+        description: 'FnOS',
+        href: 'https://www.debian.org/',
+        icon: import('@/assets/tools/debian.svg?raw')
+      },
+      {
+        name: 'Arch Linux',
+        description: 'Linux发行版',
+        href: 'https://archlinux.org/',
+        icon: import('@/assets/tools/archlinux.svg?raw')
+      },
+      {
+        name: 'iOS 16.0 & iPadOS 17.0',
+        description: '苹果移动操作系统',
+        href: 'https://www.apple.com/ios',
+        icon: import('@/assets/tools/apple.svg?raw')
+      }
+    ]}
+  />
+
+  {/* social-networks */}
+  <h2 id='social-networks'>社交网络</h2>
+  <p>
+    主要的网络用户名包括 <code>CWorld</code>、<code>CWorld0</code> 和 <code
+      >CWorld1</code
+    >。
+  </p>
+  <Substats
+    stats={[
+      {
+        platform: 'GitHub',
+        icon: 'github',
+        link: 'https://github.com/panjinye',
+        text: '关注者',
+        // api: 'github/panjinye'
+        count: 123
+      },
+      {
+        platform: 'Telegram',
+        icon: 'telegram',
+        color: '#2ca5e0',
+        link: 'https://t.me/cworld0_cn',
+        text: '订阅者',
+        // api: 'telegram/cworld0_cn'
+        count: 123
+      },
+      {
+        platform: 'Coolapk',
+        icon: 'coolapk',
+        color: '#11ab60',
+        link: 'https://www.coolapk.com/u/1384771',
+        text: '粉丝',
+        // api: 'coolapk/1384771',
+        count: 234
+      },
+      {
+        platform: 'Bilibili',
+        icon: 'bilibili',
+        color: '#fe7398',
+        link: 'https://space.bilibili.com/388346465',
+        text: '粉丝',
+        // api: 'bilibili/388346465'
+        count: 234
+      },
+      {
+        platform: 'X',
+        icon: 'x',
+        link: 'https://x.com/CWorld0',
+        text: '关注者',
+        // api: 'twitter/cworld0',
+        count: 345
+      },
+      {
+        platform: 'Steam',
+        icon: 'steam',
+        color: '#50769d',
+        link: 'https://steamcommunity.com/id/cworld',
+        text: '游戏',
+        // api: 'steamgames/76561199021278120'
+        count: 345
+      },
+      {
+        platform: 'Weibo',
+        icon: 'weibo',
+        color: '#e71f19',
+        link: 'https://weibo.com/cworld0',
+        text: '关注者',
+        // api: 'weibo/5501674056'
+        count: 456
+      },
+      {
+        platform: 'Zhihu',
+        icon: 'zhihu',
+        color: '#0084ff',
+        link: 'https://www.zhihu.com/people/wolf-03',
+        text: '关注者',
+        // api: 'zhihu/wolf-03'
+        count: 456
+      }
+    ]}
+  />
+
+  {/* gossips */}
+  <h2 id='gossips'>闲聊杂谈</h2>
+  <Collapse title='为什么叫CWorld？'>
+    原名其实是ChangingWorld，而"C"是编程世界中高级语言的长者——C语言，也被称为疯狂的首字母，是对计算机科学领域坚持精神的一种支持和希望。而ChangingWorld意味着虽然世界在变化，但我不会随波逐流，做自己，保持独特。
+  </Collapse>
+  <Collapse title='关于头像的一些历史？'>
+    <p>
+      经典的头像是随便从网上找的（我甚至在丢失原图后用过更模糊的版本）。但经过查证，原来
+      <i>おむたつ/omutatsu</i> 为著名艺术家 <i>*Luna</i> 绘制了一张可爱的封面。所以我们可以说
+      这个头像背后有一个小故事 (/≧▽≦)/
+    </p>
+    <p>
+      原图现在位于 <a
+        target='_blank'
+        href='https://www.pixiv.net/en/artworks/76316346'>Pixiv</a
+      > | <a target='_blank' href='https://x.com/i/web/status/1162648749987864576'>X</a>。
+    </p>
+  </Collapse>
+  <Collapse title='在玩什么样的音乐或音游？'>
+    
+  </Collapse>
+
+  {/* about-blog */}
+  <h2 id='about-blog'>关于博客</h2>
+  <p>访问统计：</p>
+  <Umami class='not-prose' />
+  <p>网站历史：</p>
+  <Timeline
+    events={[
+      {
+        date: '2019-06-14',
+        content: '网站萌芽，开始使用Hexo搭建博客'
+      },
+      { date: '2019-07-08', content: '网站在Gitee上部署了第一个版本' },
+      {
+        date: '2019-07-31',
+        content:
+          '购买了人生中第一个域名 <a href="https://cworld.top/" target="_blank">cworld.top</a>'
+      },
+      {
+        date: '2020-01-24',
+        content:
+          '网站部署在Coding，绑定域名 <a href="https://blog.cworld.top/" target="_blank">blog.cworld.top</a>'
+      },
+      { date: '2022-02-12', content: '迁移到Netlify并在Github上开源' },
+      {
+        date: '2022-03-01',
+        content:
+          '网站成功签名并加入 <a href="https://www.foreverblog.cn/blog/2788.html" target="_blank">Forever Blog</a>'
+      },
+      {
+        date: '2024-04-29',
+        content:
+          '使用 <a href="https://astro.build/" target="_blank">Astro</a> 和 <a href="https://github.com/srleom/astro-theme-resume" target="_blank">Astro Theme Resume</a> 重构网站（旧版本保存在 <a href="https://cworld-blogv2.netlify.app/" target="_blank">cworld-blogv2.netlify.app</a>）'
+      },
+      {
+        date: '2024-10-23',
+        content:
+          '购买新域名 <a href="https://cworld0.com/" target="_blank">cworld0.com</a>，使用全新设计的主题 <a href="https://github.com/cworld1/astro-theme-pure" target="_blank">Astro Theme Pure</a>'
+      },
+      {
+        date: '2025-11-04',
+        content:
+          '获得 <a href="https://blog.zhheo.com/p/5zo43meo.html#CWorld" target="_blank">HeoAwards2025</a> 奖项'
+      }
+    ]}
+  />
+  <p>
+    网站的顺利运行和个性化定制也依赖于以下优秀项目/服务提供商提供的资源和技术支持：
+  </p>
+  <ul>
+    <li>域名：<a href='https://ficor.net' target='_blank'>ficor.net</a></li>
+    <li>
+      框架与主题：<a href='https://astro.build/' target='_blank'>Astro</a> + <a
+        href='https://github.com/cworld1/astro-theme-pure'
+        target='_blank'>Astro Theme Pure</a
+      >
+    </li>
+    <li>
+      网站托管：<a href='https://vercel.com/' target='_blank'>Vercel</a>
+    </li>
+    <!-- <li>资源加速：<a href='https://cdn.cbd.int/' target='_blank'>CBD CDN</a></li> -->
+    <li>评论系统：<a href='https://waline.js.org' target='_blank'>Waline</a></li>
+    <li>
+      访问统计：<a href='https://github.com/umami-software/umami' target='_blank'>Umami</a>
+    </li>
+    <li>
+      其他统计：<a href='https://github.com/spencerwooo/substats' target='_blank'
+        >Substats</a
+      > & <a href='https://github.com/willow-god/Friend-Circle-Lite' target='_blank'
+        >Friend Circle Lite</a
+      >
+    </li>
+  </ul>
+  <p>...还有一件我至今坚持的事情：</p>
+  <a href='https://notbyai.fyi/' target='_blank'>
+    <NotByAISvg width='131' height='42' />
+  </a>
+</PageLayout>

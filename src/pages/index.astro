@@ -1,0 +1,119 @@
+---
+import { Image } from 'astro:assets'
+
+import { Quote } from 'astro-pure/advanced'
+import { PostPreview } from 'astro-pure/components/pages'
+import { getBlogCollection, sortMDByDate } from 'astro-pure/server'
+import { Button, Icon, Label } from 'astro-pure/user'
+import PageLayout from '@/layouts/BaseLayout.astro'
+import ProjectCard from '@/components/home/ProjectCard.astro'
+import Section from '@/components/home/Section.astro'
+import SkillLayout from '@/components/home/SkillLayout.astro'
+import config from '@/site-config'
+
+const languages = ['Python','C','C++','C#','Java','HTML','JavaScript','CSS','R','SQL','Go','PHP','Lua','Rust','ShellScript']
+const frontend = ['TypeScript', 'React', 'Vue', 'Next.js', 'Nuxt.js', 'Vite', 'Astro', 'TailwindCSS']
+const backend = ['Flask', 'Django', 'Nginx', 'Node.js', 'Express']
+const others = ['Android', 'Git', 'Docker', 'Linux']
+
+const websiteList = [
+  {
+    href: 'https://ficor.net',
+    heading: '个人博客',
+    subheading: '个人生活记录与分享',
+    imagePath: '/src/assets/projects/ficor.webp'
+  },
+  {
+    href: 'https://vii.ink',
+    heading: '七彩水墨',
+    subheading: '个人Astro博客展示',
+    imagePath: '/src/assets/projects/viiink.webp'
+  }
+]
+
+const MAX_POSTS = 10
+const allPosts = await getBlogCollection()
+const allPostsByDate = sortMDByDate(allPosts).slice(0, MAX_POSTS)
+
+const imagePath = config.logo.src
+const images = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/assets/*.{jpeg,jpg,png,gif,avif,webp}'
+)
+if (!images[imagePath])
+  throw new Error(
+    `"${imagePath}" does not exist in glob: "src/assets/*.{jpeg,jpg,png,gif,avif,webp}"`
+  )
+---
+
+<PageLayout meta={{ title: '首页' }} highlightColor='#659EB9'>
+  <main class='flex w-full flex-col items-center'>
+    <section class='animate mb-10 flex flex-col items-center gap-y-7' id='content-header'>
+      <Image
+        src={images[imagePath]()}
+        alt={config.logo.alt || 'Profile'}
+        class='h-28 w-auto rounded-full border p-1'
+        loading='eager'
+        fetchpriority='high'
+      />
+
+      <div class='flex flex-col items-center gap-y-4'>
+        <h1 class='text-3xl font-medium'>{config.author}</h1>
+        <div class='flex flex-wrap justify-center gap-x-7 gap-y-3'>
+          <Label title='China Shandong'>
+            <Icon name='location' class='size-5' slot='icon' />
+          </Label>
+          <Label title='Github' as='a' href='https://github.com/panjinye' target='_blank'>
+            <Icon name='github' class='size-5' slot='icon' />
+          </Label>
+        </div>
+      </div>
+    </section>
+
+    <div id='content' class='animate flex flex-col gap-y-10 md:w-4/5 lg:w-5/6'>
+      <Section title='关于我'>
+        <p class='text-muted-foreground'>开发者 / 设计师</p>
+        <p class='text-muted-foreground'>
+          努力学习，用AI实现自己的想法，并将其应用到实际项目中。
+        </p>
+        <Button title='了解更多' class='w-fit self-end' href='/about' variant='ahead' />
+      </Section>
+      {
+        allPostsByDate.length > 0 && (
+          <Section title='文章'>
+            <ul class='flex flex-col gap-y-1.5 sm:gap-y-2'>
+              {allPostsByDate.map((p) => (
+                <li class='flex flex-col gap-x-2 sm:flex-row'>
+                  <PostPreview post={p} />
+                </li>
+              ))}
+            </ul>
+            <Button title='更多文章' class='w-fit self-end' href='/blog' variant='ahead' />
+          </Section>
+        )
+      }
+
+      <Section title='网站列表'>
+        <div class='grid grid-cols-1 gap-3 sm:grid-cols-2'>
+          {
+            websiteList.map((site) => (
+              <ProjectCard
+                href={site.href}
+                heading={site.heading}
+                subheading={site.subheading}
+                imagePath={site.imagePath}
+              />
+            ))
+          }
+        </div>
+      </Section>
+
+      <Section title='技能'>
+        <SkillLayout title='编程语言' skills={languages} />
+        <SkillLayout title='前端开发' skills={frontend} />
+        <SkillLayout title='后端开发' skills={backend} />
+        <SkillLayout title='其他技能' skills={others} />
+      </Section>
+    </div>
+    <Quote class='mt-12' />
+  </main>
+</PageLayout>
